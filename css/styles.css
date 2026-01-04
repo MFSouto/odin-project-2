@@ -35,14 +35,22 @@ body {
 
 .taste {
     display: flex;
-    padding-top: 50px;
+    /*
     padding-left: 600px;
+   
+    padding-right: 600px;*/
     padding-bottom: 50px;
-    padding-right: 600px;
+    padding-top: 50px;
     background-color: #1f2937;
     color: #F9FAF8;
-    justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 50px;
+
+}
+
+.taste_left{
+      flex-basis: 500px;
 }
 
 .taste .taste_left .taste_title {
@@ -52,16 +60,19 @@ body {
 
 .taste .taste_left .taste_text {
     font-size: 18px;
-    padding-top:10px ;
-    padding-bottom:10px ;
-
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
-.taste .taste_right {
-    max-width: 100%;
-    height: auto;
-        padding-top:10px ;
+.taste .taste_right{
+    align-items: center;
+      align-self: center;
 
+}
+.taste img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 button {
@@ -73,7 +84,7 @@ button {
     width: 80px;
     height: 30px;
     align-self: center;
-    
+
 }
 
 .random {
@@ -94,20 +105,20 @@ button {
 .random .photos {
     display: flex;
     justify-content: space-between;
-    gap: 50px;
+    gap: 20px;
     flex-wrap: wrap;
 }
 
-.random .photos .photo-item {
+.random .photos .photo_item {
     display: flex;
     flex-direction: column;
     /* imagem em cima, texto embaixo */
-    align-self: center;
+    align-items: center;
+    flex-wrap: wrap;
+        text-align: center;
+    word-wrap: break-word ;
+    width: 200px;
     /* centraliza imagem e texto */
-}
-
-.random .photos .text {
-    text-align: center;
 }
 
 img {
@@ -137,7 +148,7 @@ img {
 }
 
 
-.CTA{
+.CTA {
     display: flex;
     justify-content: space-between;
     margin: 50px;
@@ -154,17 +165,20 @@ img {
     padding-bottom: 15px;
     font-size: 16px;
     font-weight: 300;
-    
+
 }
 
-.CTA .CTA_title{
+.CTA .CTA_title {
     font-weight: 900;
     font-size: 20px;
 }
 
-.footer{
-    background-color: #1F2937;
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #697d99;
     text-align: center;
     color: #F9FAF8;
     padding: 20px;
+    align-items: center;
 }
