@@ -1,0 +1,170 @@
+body {
+    font-family: Roboto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-left: 150px;
+    padding-bottom: 10px;
+    padding-right: 150px;
+    background-color: #1f2937;
+    color: #F9FAF8;
+    font-weight: 900;
+    font-size: 24px;
+    align-items: center;
+
+}
+
+.header ul {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    list-style-type: none;
+    gap: 10px;
+}
+
+.header a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.taste {
+    display: flex;
+    padding-top: 50px;
+    padding-left: 600px;
+    padding-bottom: 50px;
+    padding-right: 600px;
+    background-color: #1f2937;
+    color: #F9FAF8;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.taste .taste_left .taste_title {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.taste .taste_left .taste_text {
+    font-size: 18px;
+    padding-top:10px ;
+    padding-bottom:10px ;
+
+}
+
+.taste .taste_right {
+    max-width: 100%;
+    height: auto;
+        padding-top:10px ;
+
+}
+
+button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: 2px solid #F9FAF8;
+    border-radius: 5px;
+    padding: 5px;
+    width: 80px;
+    height: 30px;
+    align-self: center;
+    
+}
+
+.random {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    background-color: #FFFFFF;
+}
+
+.random .random_title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding: 15px;
+}
+
+.random .photos {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.random .photos .photo-item {
+    display: flex;
+    flex-direction: column;
+    /* imagem em cima, texto embaixo */
+    align-self: center;
+    /* centraliza imagem e texto */
+}
+
+.random .photos .text {
+    text-align: center;
+}
+
+img {
+    border: 2px solid #1F2937;
+    border-radius: 5px;
+}
+
+
+.quote {
+    background-color: #e5e7eb;
+    padding-top: 50px;
+    padding-left: 150px;
+    padding-bottom: 50px;
+    padding-right: 150px;
+}
+
+.quote .quote_text {
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.quote .quote_author {
+    font-weight: 900;
+    font-size: 18px;
+
+    text-align: right;
+}
+
+
+.CTA{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    margin-left: 600px;
+    margin-bottom: 50px;
+    margin-right: 600px;
+    border: 2px solid #3882F6;
+    border-radius: 3px;
+    background-color: #3882F6;
+    color: #e5e7eb;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: 16px;
+    font-weight: 300;
+    
+}
+
+.CTA .CTA_title{
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.footer{
+    background-color: #1F2937;
+    text-align: center;
+    color: #F9FAF8;
+    padding: 20px;
+}
